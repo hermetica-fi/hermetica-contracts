@@ -110,7 +110,7 @@ Close Position: zest-close-remove() → Unstake sUSDh → Repay loan → Remove 
 ### Prerequisites
 - [Clarinet](https://github.com/stx-labs/clarinet) - Clarity development environment
 - [Clarigen](https://github.com/mechanismHQ/clarigen) - TypeScript type generator
-- Node.js v20+
+- Node.js 22.24.0 or 24.24.0
 - [Hiro API Key](https://platform.hiro.so/) - Required for mainnet fork testing
 
 ### Setup
